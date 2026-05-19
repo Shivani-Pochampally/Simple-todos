@@ -1,0 +1,12 @@
+.list-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: between;
+  text-align: center;
+}
+.delete-button {
+  background-color: transparent;
+  color: #ff0b37;
+  border-radius: 6px;
+  border-color: #ff0b37;
+}

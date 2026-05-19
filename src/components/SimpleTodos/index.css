@@ -1,0 +1,11 @@
+.app-container {
+  background-color: #ffc2a0;
+  text-align: center;
+}
+.cardContainer {
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+.heading {
+  color: #ff8542;
+}
